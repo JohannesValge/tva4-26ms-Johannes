@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mida õppisin – Johannes Valge</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    img { max-width: 100%; height: auto; }
+    footer { margin-top: 3rem; color: #666; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <p><a href="./">← Avalehele</a></p>
+  <h1>Mida ma kursusel õppisin</h1>
+
+  <img src="img/deploy.svg" alt="Deploy teekond: minu arvuti, GitHub (PR, CI, merge) ja server (Nginx)" width="640" height="160">
+
+  <h2>1. kohtumine</h2>
+  <ul>
+    <li>Lõin SSH-võtme ja logisin sellega kursuseserverisse sisse.</li>
+    <li>Panin lehe serverisse käsitsi käsuga <code>rsync</code>.</li>
+    <li>Tegin GitHub Pagesi lehe, mis uueneb iga merge'i järel.</li>
+  </ul>
+
+  <h2>2. kohtumine</h2>
+  <ul>
+    <li>Tegin eraldi deploy-võtme ja panin selle GitHubi Secretsisse.</li>
+    <li>Deploy workflow viib lehe serverisse automaatselt.</li>
+    <li>CI kontrollib iga Pull Requesti HTML-i ja <code>main</code> on kaitstud.</li>
+  </ul>
+
+  <footer>K-TVA4-26MS · Johannes Valge</footer>
+</body>
+</html>
